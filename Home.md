@@ -1,3 +1,5 @@
+# OUTDATED & UNDER CONSTRUCTION
+
 # Using the hud
 
 ## Casual toggle
@@ -6,22 +8,22 @@
 
 The HUD can be switched between Jump Mode and Casual Mode by clicking the logo on the main menu. Jump Mode aims to add extra functionality and remove irrelevant elements.
 
-| **Feature**                   | **Jump Mode**                                                     | **Casual Mode** |
-|---------                      |-----------                                                        |-------------  |
-|**Matchmaking Dashboard**      | Disabled                                                          | Enabled       |
-|**Pause Menu**                 | Utility buttons enabled                                           | Utility buttons disabled |
-|**Ammo**                       | Centered in minmode, customization option to hide completely      | No minmode    |
-|**Cow Mangler**                | Small centered bar in minmode                                     | No minmode    |
-|**Uber Percentage**            | Centered in minmode                                               | No minmode    |
-|**Demo sticky count**          | Centered & lower ypos in minmode, customization option to disable completely | No minmode |
-|**Killstreak Counter**         | Disabled                                                          | Enabled       |
-|**Class Selection**            | Soldier & Demo Only                                               | All Classes   |
-|**Team Menu**                  | Large 'Join' & 'Spectate' buttons                                 | Typical team menu |
-|**Scoreboard**                 | Minimal, no team colors, no team names                            |               |
-|**Player Health**              | Hidden in minmode                                                 | No minmode    |
-|**TargetID**                   | No health value, larger font, different ypos                      | Health value enabled, smaller font, centered ypos, team colored bar |
-|**Contracts available thingy** | Disabled                                                          | Enabled       |
-|**Config**                     | Teamstatus disabled                                               | Teamstatus enabled |
+| **Feature**                    | **Jump Mode**                                                                | **Casual Mode**                                                     |
+| ------------------------------ | ---------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| **Matchmaking Dashboard**      | Disabled                                                                     | Enabled                                                             |
+| **Pause Menu**                 | Utility buttons enabled                                                      | Utility buttons disabled                                            |
+| **Ammo**                       | Centered in minmode, customization option to hide completely                 | No minmode                                                          |
+| **Cow Mangler**                | Small centered bar in minmode                                                | No minmode                                                          |
+| **Uber Percentage**            | Centered in minmode                                                          | No minmode                                                          |
+| **Demo sticky count**          | Centered & lower ypos in minmode, customization option to disable completely | No minmode                                                          |
+| **Killstreak Counter**         | Disabled                                                                     | Enabled                                                             |
+| **Class Selection**            | Soldier & Demo Only                                                          | All Classes                                                         |
+| **Team Menu**                  | Large 'Join' & 'Spectate' buttons                                            | Typical team menu                                                   |
+| **Scoreboard**                 | Minimal, no team colors, no team names                                       |                                                                     |
+| **Player Health**              | Hidden in minmode                                                            | No minmode                                                          |
+| **TargetID**                   | No health value, larger font, different ypos                                 | Health value enabled, smaller font, centered ypos, team colored bar |
+| **Contracts available thingy** | Disabled                                                                     | Enabled                                                             |
+| **Config**                     | Teamstatus disabled                                                          | Teamstatus enabled                                                  |
 
 ## Using speedos
 
@@ -33,11 +35,12 @@ SKeys can be toggled on and off using the button on the pause menu while in Jump
 
 Demoman's pipe timer works similarly and your keys must also be rebound for it to function.
 
-I recommend rebinding your *jump* and *quickswitch* keys in `#jumpconfig.cfg` and `#casualconfig.cfg` as TF2 has some hardcoded actions that don't work with aliases. Because of this, JumpHUD's jump bind cannot exit a taunt and quickswitch bind cannot exit the taunt or eureka effect menus.
+I recommend rebinding your _jump_ and _quickswitch_ keys in `#jumpconfig.cfg` and `#casualconfig.cfg` as TF2 has some hardcoded actions that don't work with aliases. Because of this, JumpHUD's jump bind cannot exit a taunt and quickswitch bind cannot exit the taunt or eureka effect menus.
 
 ## Pause menu buttons
 
 The following utility buttons have been added to the pause menu in Jump Mode:
+
 - Toggle Speed Graphs
 - Toggle Show Keys
 - Toggle HUD Min Mode
@@ -61,24 +64,25 @@ Buttons to toggle between different save location slots have been added to the p
 # Soldier & Demo Speedos
 
 The following options can be customized in the Solder & Demo speedo pages
+
 - All Speedos
-    - Active Speedos
-        - Lets you choose which speedos are active and in what order
-    - Size
-    - Rounding
-    - Shadows
-    - Dynamic Colors
-        - Main
-        - Close
-        - Good
+     - Active Speedos
+          - Lets you choose which speedos are active and in what order
+     - Size
+     - Rounding
+     - Shadows
+     - Dynamic Colors
+          - Main
+          - Close
+          - Good
 - Heighto
-    - Dynamic Colors
-        - Main
-        - Double
-        - Triple
-        - Max Velocity
+     - Dynamic Colors
+          - Main
+          - Double
+          - Triple
+          - Max Velocity
 - All Speedos Individually
-    - Static Color
+     - Static Color
 
 # Config customization
 
@@ -92,11 +96,6 @@ These function like normal class config files except the files in `##jump_class_
 
 # Advanced customization
 
-
-
 ## Changing dynamic color ranges
 
-
-
 ## Enabling speedos in casual
-
