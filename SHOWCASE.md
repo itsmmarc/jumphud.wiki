@@ -1,3 +1,5 @@
+![Wallpapers](screenshots/jump/wallpapers.webp)
+
 <details>
 
 <summary>Jump Mode</summary>
@@ -6,39 +8,39 @@
 
 ## Main Menu
 
-![Main Menu](/screenshots/jump/mainmenu.jpg)
+![Main Menu](screenshots/jump/mainmenu.jpg)
 
 ## Options Menu
 
-![Options Menu](/screenshots/jump/settings.jpg)
+![Options Menu](screenshots/jump/settings.jpg)
 
 ## Server Browser
 
-![Server Browser](/screenshots/jump/serverbrowser.jpg)
+![Server Browser](screenshots/jump/serverbrowser.jpg)
 
 ## Loading Screen
 
-![Loading Menu](/screenshots/jump/loadingscreen.png)
+![Loading Menu](screenshots/jump/loadingscreen.png)
 
 ## Team Selection
 
-![Team Selection](/screenshots/jump/teammenu.jpg)
+![Team Selection](screenshots/jump/teammenu.jpg)
 
 ## Class Selection
 
-![Class Selection](/screenshots/jump/classselection.jpg)
+![Class Selection](screenshots/jump/classselection.jpg)
 
 ## Pause Menu
 
-![Pause Menu](/screenshots/jump/pausemenu.jpg)
+![Pause Menu](screenshots/jump/pausemenu.jpg)
 
 ## Soldier In-Game HUD
 
-![Soldier In-Game HUD](/screenshots/jump/soldier_apng.png)
+![Soldier In-Game HUD](screenshots/jump/soldier_apng.png)
 
 ## Demo In-Game HUD
 
-![Demo In-Game HUD](/screenshots/jump/demo_apng.png)
+![Demo In-Game HUD](screenshots/jump/demo_apng.png)
 
 ## Speedos (Using custom font option Roboto)
 
@@ -46,15 +48,11 @@
 
 ## Scoreboard
 
-![Scoreboard](/screenshots/jump/scoreboard.jpg)
+![Scoreboard](screenshots/jump/scoreboard.jpg)
 
 ## Spectator HUD
 
-![Spectator HUD](/screenshots/jump/spectator1.jpg)
-
-## Spectator HUD (Tempus HUD Disabled)
-
-![Spectator HUD (Tempus HUD Disabled)](/screenshots/jump/spectator2.jpg)
+![Spectator HUD](screenshots/jump/spectator.jpg)
 
 </div>
 
@@ -68,55 +66,55 @@
 
 ## Main Menu
 
-![Main Menu](/screenshots/casual/mainmenu.jpg)
+![Main Menu](screenshots/casual/mainmenu.jpg)
 
 ## Matchmaking
 
-![Matchmaking](/screenshots/casual/mmdashboard.jpg)
+![Matchmaking](screenshots/casual/mmdashboard.jpg)
 
 ## Team Menu
 
-![Team Menu](/screenshots/casual/teammenu.jpg)
+![Team Menu](screenshots/casual/teammenu.jpg)
 
 ## Class Selection
 
-![Class Selection](/screenshots/casual/classselection.jpg)
+![Class Selection](screenshots/casual/classselection.jpg)
 
 ## Health & Ammo
 
-![Health & Ammo](/screenshots/casual/mainhud.jpg)
+![Health & Ammo](screenshots/casual/mainhud.jpg)
 
 ## Health Buff
 
-![Health Buff](/screenshots/casual/healthbuff.jpg)
+![Health Buff](screenshots/casual/healthbuff.jpg)
 
 ## Low Health/Ammo
 
-![Low Health/Ammo](/screenshots/casual/lowhealthammo.jpg)
+![Low Health/Ammo](screenshots/casual/lowhealthammo.jpg)
 
 ## Item Meters
 
-![Item Meters](/screenshots/casual/itemmeters.jpg)
+![Item Meters](screenshots/casual/itemmeters.jpg)
 
 ## Engineer HUD
 
-![Engineer HUD](/screenshots/casual/engineer.jpg)
+![Engineer HUD](screenshots/casual/engineer.jpg)
 
 ## Spy HUD
 
-![Spy HUD](/screenshots/casual/spy.jpg)
+![Spy HUD](screenshots/casual/spy.jpg)
 
 ## TargetID
 
-![TargetID](/screenshots/casual/targetid.jpg)
+![TargetID](screenshots/casual/targetid.jpg)
 
 ## Scoreboard
 
-![Scoreboard](/screenshots/casual/scoreboard.jpg)
+![Scoreboard](screenshots/casual/scoreboard.jpg)
 
 ## Freezecam
 
-![Freezecam](/screenshots/casual/freezecam.png)
+![Freezecam](screenshots/casual/freezecam.png)
 
 </div>
 
@@ -130,11 +128,11 @@
 
 ## Competitive Ready Up
 
-![Competitive Ready Up](/screenshots/casual/compreadyup.jpg)
+![Competitive Ready Up](screenshots/casual/compreadyup.jpg)
 
 ## Competitive Spectator
 
-![Competitive Spectator](/screenshots/casual/compspectator.jpg)
+![Competitive Spectator](screenshots/casual/compspectator.jpg)
 
 </div>
 
@@ -148,11 +146,11 @@
 
 ## MVM
 
-![MVM](/screenshots/casual/mvm.jpg)
+![MVM](screenshots/casual/mvm.jpg)
 
 ## MVM Buy Menu
 
-![MVM Buy Menu](/screenshots/casual/mvmbuymenu.jpg)
+![MVM Buy Menu](screenshots/casual/mvmbuymenu.jpg)
 
 </div>
 
@@ -166,15 +164,15 @@
 
 ## Items
 
-![Items](/screenshots/items.png)
+![Items](screenshots/items.png)
 
 ## Loadout
 
-![Loadout](/screenshots/loadout.png)
+![Loadout](screenshots/loadout.png)
 
 ## Inventory
 
-![Inventory](/screenshots/inventory.jpg)
+![Inventory](screenshots/inventory.jpg)
 
 </div>
 
@@ -182,4 +180,4 @@
 
 ## Console
 
-![Console](/screenshots/consolecredits.jpg)
+![Console](screenshots/consolecredits.png)
