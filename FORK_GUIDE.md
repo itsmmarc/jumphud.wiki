@@ -5,19 +5,25 @@
 - GitHub account
 - git https://git-scm.com/install/
 - VSCode (VSCodium) https://github.com/VSCodium/vscodium/releases/latest
+- (Recommended) VSCode VDF Extension https://github.com/cooolbros/vscode-vdf
 
 ## Forking
 
 1. Go to https://github.com/itsmmarc/jumphud
 2. Create a new fork using the button at the top right of the page.
     - Untick the checkbox that says "Copy the `master` branch only"
+
+<img width="940" height="165" alt="image" src="https://github.com/user-attachments/assets/21c7ac13-9e1c-43b6-a1a0-243fb77cff5a" />
+<img width="940" height="648" alt="image" src="https://github.com/user-attachments/assets/3b175b9f-2cf4-43c0-bc40-b8f228eb5211" />
+
 3. Clone your fork
     - Open `tf/custom` in VSCodium
     - Open the console using `ctrl + ~`
     - enter `git clone https://github.com/YOUR_GITHUB_USERNAME/jumphud.git`
     - enter `cd jumphud`
 
-If you are starting with an existing edit of jumphud:
+
+*If you are starting with a new edit, skip steps 5-7. Make your changes before proceeding with step 8.*
 
 5. Checkout the version of jumphud that your edit currently uses.
     - enter `git checkout VERSION_NUMBER`, eg: `git checkout v2.5.1`. You can see a full list of tags [here](https://github.com/itsmmarc/jumphud/tags)
@@ -37,6 +43,8 @@ If you are starting with an existing edit of jumphud:
 1. Go to `https://github.com/YOUR_GITHUB_USERNAME/jumphud/tree/YOUR_EDIT`
 
 2. Click "Sync fork" then "Update branch"
+
+<img width="940" height="441" alt="image" src="https://github.com/user-attachments/assets/59817164-5355-43ed-bf4b-135fb50d836b" />
 
 3. Handle any merge conflicts if there are any.
 
