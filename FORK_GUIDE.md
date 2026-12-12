@@ -23,14 +23,14 @@
     - enter `cd jumphud`
 
 
-*If you are starting with a new edit, skip steps 5-7. Make your changes before proceeding with step 8.*
+*If you are starting with a new edit, skip steps 4-6. Make your changes before proceeding with step 7.*
 
-5. Checkout the version of jumphud that your edit currently uses.
+4. Checkout the version of jumphud that your edit currently uses.
     - enter `git checkout VERSION_NUMBER`, eg: `git checkout v2.5.1`. You can see a full list of tags [here](https://github.com/itsmmarc/jumphud/tags)
-6. Create a new branch, this will be where your edit lives
+5. Create a new branch, this will be where your edit lives
     - enter `git checkout -b YOUR_EDIT`
-7. Drag and drop your existing edit into the `jumphud` folder you created with step 4 in `tf/custom`
-8. Commit the changes that your edit made
+6. Drag and drop your existing edit into the `jumphud` folder you created with step 3 in `tf/custom`
+7. Commit the changes that your edit made
     - enter `git commit -a -m "MESSAGE"`
     - enter `git config set push.autoSetupRemote true`
     - enter `git config user.name "YOUR_GITHUB_USERNAME"`
